@@ -10,7 +10,7 @@ def make_scraper():
         return None
 
 SCHOLAR_ID = "TxioLDYAAAAJ"
-SINTA_JOURNAL_ID = "13830"
+SINTA_JOURNAL_ID = "10870"
 DATA_FILE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data.json")
 GS_URL = f"https://scholar.google.com/citations?user={SCHOLAR_ID}&hl=en"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
